@@ -5,5 +5,5 @@ Here is a list of contents of this Wiki:
 - [Testing of the application](https://github.com/JonathanTurriff/SimpleChatJT/wiki/Testing)
 - Architecture of the application
 - User interface
-- Reason behind the use of JavaFX
+- Reason behind the use of JavaFX[Reason behind the use of JavaFX](https://github.com/JonathanTurriff/SimpleChatJT/wiki/Personal-Reason)
 
