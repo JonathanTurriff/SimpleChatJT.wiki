@@ -1,7 +1,7 @@
 Welcome to the SimpleChatJT wiki!
 
 Here is a list of contents of this Wiki:
-- Running and installation of the application
+- [Running and installation of the application](https://github.com/JonathanTurriff/SimpleChatJT/wiki/Building-and-running-SimpleChatJT)n
 - [Testing of the application](https://github.com/JonathanTurriff/SimpleChatJT/wiki/Testing)
 - Architecture of the application
 - User interface
