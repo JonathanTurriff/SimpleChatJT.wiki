@@ -12,6 +12,6 @@ There were two frameworks used for this project. First one being the [OCSF](http
 
 I created a state diagram for a Server and a Client in UMPLE. Here are some of the State diagrams:
 
-![file:///C:/Users/jonat/Desktop/ClientServerSM/ClientSM.png](yes)
+![https://drive.google.com/file/d/1LGgEfsTg1PW05--2CzLtPJZkDh2turYy/view](yes)
 
 ## How to improve from my project:
