@@ -13,5 +13,6 @@ There were two frameworks used for this project. First one being the [OCSF](http
 I created a state diagram for a Server and a Client in UMPLE. Here are some of the State diagrams:
 
 ![yes](https://i.gyazo.com/65033f9743c12ad1c7aa25a48f8d54e7.png)
+![yes](https://i.gyazo.com/bd875bcf49a509f45d7c54e379e6942e.png)
 
 ## How to improve from my project:
