@@ -8,6 +8,9 @@ There were two frameworks used for this project. First one being the [OCSF](http
 
 ## Important aspects of this repository:
 
+The two main classes that run the whole Client-Server application are [ServerConsole.java](https://github.com/JonathanTurriff/SimpleChatJT/blob/master/src/main/java/src/ServerConsole.java) and [ClientConsole.java](https://github.com/JonathanTurriff/SimpleChatJT/blob/master/src/main/java/src/ClientConsole.java).
+
+
 ## State diagram of the Server and Client for the project:
 
 I created a state diagram for a Server and a Client in UMPLE. Here are some of the State diagrams:
