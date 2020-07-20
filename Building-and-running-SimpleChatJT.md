@@ -2,7 +2,7 @@
 
 ## Installing the application:
 For the Installation, make sure you are using Java11 and that you have some kind of IDE like intelliJ where you can run gradle files.
-Download the repository and try it out yourself.
+Download the repository and try it out [yourself.](https://github.com/JonathanTurriff/SimpleChatJT).
 
 ## Running the application:
 The project is using application plugin of gradle to run itself.
