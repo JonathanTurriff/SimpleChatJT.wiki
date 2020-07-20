@@ -17,6 +17,7 @@ Client State machine:
 ![yes](https://i.gyazo.com/65033f9743c12ad1c7aa25a48f8d54e7.png)
 
 Server State machine:
+
 ![yes](https://i.gyazo.com/bd875bcf49a509f45d7c54e379e6942e.png)
 
 ## How to improve from my project:
