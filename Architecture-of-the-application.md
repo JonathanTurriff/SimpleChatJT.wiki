@@ -34,5 +34,7 @@ Server State machine:
 
 ## How to improve from my project:
 Anything can be done from now to improve my project. The main way would be to improve distribution so that you wouldn't need an IDE or any kind of software to run it.
+
 Another improvement could be done to the server's handleMessageFromClient method and the handleServerCommands method for more possibilities and cool things to be done.
+
 Finally, I think there are millions of ways to improve my project but the best one would be to get people to test it and have other minds to work with os that we can brainstorm to come up with the best version of the program possible.
