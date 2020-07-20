@@ -10,4 +10,8 @@ There were two frameworks used for this project. First one being the [OCSF](http
 
 ## State diagram of the Server and Client for the project:
 
+I created a state diagram for a Server and a Client in UMPLE. Here are some of the State diagrams:
+
+![file:///C:/Users/jonat/Desktop/ClientServerSM/ClientSM.png](yes)
+
 ## How to improve from my project:
