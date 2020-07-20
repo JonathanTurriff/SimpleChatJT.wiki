@@ -1,6 +1,6 @@
 # Installing and running the application:
 The project is using application plugin of gradle to run itself.
 Within the gradle tasks, you can find a tab called application where there is a RUN task, that is where you will run the program
-![](https://gyazo.com/d68fb56220aded0a7d11c31358ff75d2)
+![yes](https://gyazo.com/d68fb56220aded0a7d11c31358ff75d2)
 It is by default set to running the ClientConsole.java file but if you wanted to make it run ServerConsole.java,
 you have to change the "mainClassName = 'src.ClientConsole'" in build.gradle to "mainClassName = 'src.ServerConsole'" and repeat the run action above.
