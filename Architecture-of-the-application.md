@@ -10,6 +10,8 @@ There were two frameworks used for this project. First one being the [OCSF](http
 
 The two main classes that run the whole Client-Server application are [ServerConsole.java](https://github.com/JonathanTurriff/SimpleChatJT/blob/master/src/main/java/src/ServerConsole.java) and [ClientConsole.java](https://github.com/JonathanTurriff/SimpleChatJT/blob/master/src/main/java/src/ClientConsole.java).
 
+[ClientConsole.java](https://github.com/JonathanTurriff/SimpleChatJT/blob/master/src/main/java/src/ClientConsole.java) calls within its main function a file name login.fxml which initiates the GUI. The login.fxml file has a controller named [LoginController.java](https://github.com/JonathanTurriff/SimpleChatJT/blob/master/src/main/java/src/clientGUI/LoginController.java) which controls and sets all the buttons within the login.fxml GUI. When clicking the button on login.fxml, it activates the handleClick method within [LoginController.java](https://github.com/JonathanTurriff/SimpleChatJT/blob/master/src/main/java/src/clientGUI/LoginController.java) which switches the GUI from login.fxml to chatBox.fxml. chatBox.fxml also has a controller named [ChatBoxController.java](https://github.com/JonathanTurriff/SimpleChatJT/blob/master/src/main/java/src/clientGUI/ChatBoxController.java) which handles all the actions from the GUI window. If you press the Enter key, it sends the chat to the server and displays it in the textArea. If you press the logout button, it calls the handleClick method which leads you back to the main screen.
+
 
 ## State diagram of the Server and Client for the project:
 
