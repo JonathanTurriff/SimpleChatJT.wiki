@@ -32,7 +32,7 @@ Server State machine:
 
 ![yes](https://i.gyazo.com/bd875bcf49a509f45d7c54e379e6942e.png)
 
-## How to improve from my project:
+## How to improve my project:
 Anything can be done from now to improve my project. The main way would be to improve distribution so that you wouldn't need an IDE or any kind of software to run it.
 
 Another improvement could be done to the server's handleMessageFromClient method and the handleServerCommands method for more possibilities and cool things to be done.
