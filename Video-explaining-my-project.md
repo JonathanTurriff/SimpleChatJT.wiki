@@ -1,1 +1,1 @@
-Here's the video: https://studio.youtube.com/video/P0fR-Wt3dNs/edit/basic
+Here's the video: https://www.youtube.com/watch?v=P0fR-Wt3dNs&feature=youtu.be
