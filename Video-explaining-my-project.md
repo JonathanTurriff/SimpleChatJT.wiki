@@ -1,1 +1,1 @@
-insert link here
+Here's the video: https://studio.youtube.com/video/P0fR-Wt3dNs/edit/basic
