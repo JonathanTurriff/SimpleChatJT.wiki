@@ -88,7 +88,7 @@ Junit tests were really hard to write due to the fact that it would be testing a
 3. Press the Stop Server Button for the Server and the logout button for both the Client followed by the close button for all three.
 - This should close the applications peacefully.
 
-## Test #12:
+## Test #12: Displaying messages on Server and Client
 1. Follow the same steps as test#10.
 2. Type "Hello" in the console.
 - This should display "SERVER MSG> Hello" in both the Console and ChatBox.
